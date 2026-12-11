@@ -1,0 +1,58 @@
+{
+  "id": "lab241-home",
+  "name": "랩241 홈페이지",
+  "group": "랩241",
+  "source": {
+    "repo": "ssm5719/home",
+    "branch": "main",
+    "commit": "4b1036b9fddfe655fd2169daed5ea5c5cd671957",
+    "commitDate": "2026-10-06T18:16:49+09:00",
+    "url": "https://github.com/ssm5719/home/tree/4b1036b9fddfe655fd2169daed5ea5c5cd671957/",
+    "tokensPath": "tokens.css",
+    "format": "css-vars"
+  },
+  "specHash": "b960c180cde6",
+  "themes": [
+    {
+      "id": "light",
+      "name": "라이트"
+    },
+    {
+      "id": "dark",
+      "name": "다크"
+    }
+  ],
+  "keyColor": {
+    "name": "color-accent",
+    "value": "#ff9800"
+  },
+  "tokenCounts": {
+    "color": 16,
+    "fontFamily": 2,
+    "fontSize": 12,
+    "lineHeight": 4,
+    "fontWeight": 3,
+    "letterSpacing": 2,
+    "spacing": 17,
+    "size": 9,
+    "radius": 3,
+    "shadow": 1,
+    "duration": 3,
+    "easing": 1,
+    "other": 1
+  },
+  "fonts": [],
+  "files": [
+    {
+      "path": "source/tokens.css",
+      "from": "tokens.css"
+    },
+    {
+      "path": "source/design.md",
+      "from": "design.md"
+    }
+  ],
+  "components": [],
+  "missing": [],
+  "notes": []
+}
