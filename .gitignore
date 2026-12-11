@@ -1,0 +1,4 @@
+dist/
+node_modules/
+.collect-summary.txt
+.DS_Store

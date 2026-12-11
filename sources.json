@@ -1,0 +1,203 @@
+{
+  "$comment": "수집할 디자인 원본 목록이에요. 서비스를 더하거나 경로가 바뀌면 이 파일만 고치면 돼요. format: design-json(디자인 토큰 JSON) · css-vars(CSS 변수) · flutter-dart(Flutter 테마 파일).",
+  "systems": [
+    {
+      "id": "eseodang-admin",
+      "name": "이서당 관리자",
+      "group": "이서당",
+      "repo": "ssm5719/eseodang",
+      "branch": "main",
+      "tokens": {
+        "path": "admin/tokens.json",
+        "format": "design-json"
+      },
+      "files": [
+        "admin/tokens.css",
+        "admin/bundle.css",
+        "admin/DESIGN.md",
+        "admin/README.md",
+        "admin/CHANGELOG.md"
+      ],
+      "components": [
+        "admin/components/*.md"
+      ],
+      "keyColor": "violet",
+      "notes": [
+        "색 변수 이름은 --violet이지만 v1.1부터 값은 이서당 블루예요."
+      ]
+    },
+    {
+      "id": "eseodang-kiosk",
+      "name": "이서당 키오스크",
+      "group": "이서당",
+      "repo": "ssm5719/eseodang",
+      "branch": "main",
+      "tokens": {
+        "path": "kiosk/design-system/tokens.json",
+        "format": "design-json"
+      },
+      "files": [
+        "kiosk/design-system/tokens.css",
+        "kiosk/design-system/kiosk-components.css",
+        "kiosk/design-system/README.md"
+      ],
+      "components": []
+    },
+    {
+      "id": "eseodang-homepage",
+      "name": "이서당 홈페이지",
+      "group": "이서당",
+      "repo": "ssm5719/eseodang",
+      "branch": "main",
+      "tokens": {
+        "path": "homepage/canvas/site.css",
+        "format": "css-vars",
+        "themes": [
+          {
+            "id": "dark",
+            "name": "다크",
+            "selectors": [
+              ".esd, .esd-part"
+            ]
+          }
+        ]
+      },
+      "files": [
+        "homepage/DESIGN.md",
+        "homepage/canvas/README.md"
+      ],
+      "components": [],
+      "keyColor": "pri"
+    },
+    {
+      "id": "cloudlearning",
+      "name": "클라우드러닝",
+      "group": "클라우드러닝",
+      "repo": "ssm5719/cl",
+      "branch": "main",
+      "tokens": {
+        "path": "design/tokens.json",
+        "format": "design-json"
+      },
+      "files": [
+        "design/tokens.css",
+        "design/README.md",
+        "design/CHANGELOG.md",
+        "design/public-ui-rules.md",
+        "design/audit.md",
+        "design/scope.md"
+      ],
+      "components": [
+        "design/components/*/README.md"
+      ],
+      "keyColor": "cl-primary",
+      "notes": [
+        "원본은 design/ 폴더로 보고 있어요. lab/css, aitest/kit 안의 복사본은 일부 값이 design/과 달라요."
+      ]
+    },
+    {
+      "id": "laby",
+      "name": "LABY",
+      "group": "LABY",
+      "repo": "ssm5719/laby4k",
+      "branch": "main",
+      "tokens": {
+        "path": "src/styles/tokens.css",
+        "format": "css-vars",
+        "themes": [
+          {
+            "id": "light",
+            "name": "라이트",
+            "selectors": [
+              ":root"
+            ]
+          },
+          {
+            "id": "dark",
+            "name": "다크",
+            "selectors": [
+              ":root[data-theme=\"dark\"]"
+            ]
+          }
+        ]
+      },
+      "files": [
+        "design.md"
+      ],
+      "components": [],
+      "keyColor": "color-primary-default",
+      "notes": [
+        "주황이 두 가지예요(color-primary-default와 color-brand-primary). 어느 쪽이 기준인지 정해지면 여기에 적어 주세요."
+      ]
+    },
+    {
+      "id": "lab241-home",
+      "name": "랩241 홈페이지",
+      "group": "랩241",
+      "repo": "ssm5719/home",
+      "branch": "main",
+      "tokens": {
+        "path": "tokens.css",
+        "format": "css-vars",
+        "themes": [
+          {
+            "id": "light",
+            "name": "라이트",
+            "selectors": [
+              ":root"
+            ]
+          },
+          {
+            "id": "dark",
+            "name": "다크",
+            "selectors": [
+              ":root[data-theme=dark]"
+            ]
+          }
+        ]
+      },
+      "files": [
+        "design.md"
+      ],
+      "components": [],
+      "keyColor": "color-accent"
+    },
+    {
+      "id": "ssaembang",
+      "name": "쌤방",
+      "group": "쌤방",
+      "repo": "ssm5719/ssaembang",
+      "branch": "main",
+      "tokens": {
+        "path": "shared/tokens.css",
+        "format": "css-vars",
+        "themes": [
+          {
+            "id": "light",
+            "name": "라이트",
+            "selectors": [
+              ":root"
+            ]
+          }
+        ]
+      },
+      "files": [],
+      "components": [],
+      "keyColor": "ink"
+    },
+    {
+      "id": "felinote",
+      "name": "펠리노트",
+      "group": "펠리노트",
+      "repo": "ssm5719/felinote",
+      "branch": "main",
+      "tokens": {
+        "path": "app/lib/app/theme.dart",
+        "format": "flutter-dart"
+      },
+      "files": [],
+      "components": [],
+      "keyColor": "primary"
+    }
+  ]
+}

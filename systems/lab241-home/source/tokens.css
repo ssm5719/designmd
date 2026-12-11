@@ -1,0 +1,136 @@
+/* =====================================================================
+   Lab241 — Design tokens
+   이 파일만 고치면 사이트 전체의 색·글자·여백·모서리·모션이 바뀝니다.
+   모든 컴포넌트(site.css)는 여기 정의된 변수만 사용합니다.
+   ===================================================================== */
+
+:root {
+  /* ---------- Color · brand ---------- */
+  --color-accent:      #ff9800;   /* 기본 버튼, 체크박스, 선택 강조 */
+  --color-accent-600:  #f57c00;   /* hover · 현재 메뉴 · 포커스 링 · 강조 글씨 */
+  --color-accent-700:  #f57c00;   /* 강조 글씨 (600과 동일) */
+  --color-on-accent:   #212124;   /* 주황 위 글씨 */
+  --brand-tint:        #fff4e5;   /* 연한 주황 면 */
+
+  /* ---------- Color · neutral (light) ---------- */
+  --color-bg:          #ffffff;   /* 페이지 바탕 */
+  --color-bg-2:        #f2f3f6;   /* hover 면, 이미지 자리 */
+  --color-surface:     #f7f8fa;   /* 카드, 푸터 */
+  --color-text:        #212124;   /* 본문 */
+  --ink2:              #555d6d;   /* 보조 글씨 */
+  --color-divider:     #eaebee;   /* 1px 구분선 */
+  --color-border:      rgba(33, 33, 36, .14);  /* 입력창·외곽선 버튼 */
+  --color-overlay:     rgba(0, 0, 0, .5);      /* 대화상자 뒤 */
+
+  /* ---------- Typography ---------- */
+  --font-body: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard Variable", Pretendard, "Segoe UI", "Malgun Gothic", system-ui, sans-serif;
+  --font-heading: var(--font-body);
+
+  --fs-display: clamp(32px, 4.4vw, 48px);   /* 메인 히어로 */
+  --fs-title:   clamp(30px, 3.8vw, 42px);   /* 페이지 제목 */
+  --fs-h2:      clamp(24px, 2.8vw, 34px);   /* 섹션 제목 */
+  --fs-h2-sm:   clamp(20px, 2.2vw, 28px);   /* 작은 섹션 제목 · 배너 */
+  --fs-stat:    clamp(28px, 3.4vw, 42px);   /* 통계 숫자 */
+  --fs-h3:      20px;
+  --fs-h4:      17px;
+  --fs-lead:    18px;
+  --fs-body:    16px;
+  --fs-sm:      14px;
+  --fs-xs:      13px;
+  --fs-2xs:     12px;
+
+  --lh-tight: 1.35;   /* 제목 */
+  --lh-snug:  1.4;    /* 작은 제목 */
+  --lh-body:  1.5;    /* 본문 */
+  --lh-lead:  1.6;    /* 리드 문단 */
+
+  --fw-regular: 400;
+  --fw-medium:  600;  /* 버튼 · 라벨 · 메뉴 */
+  --fw-bold:    700;  /* 제목 */
+
+  --ls-body: -.02em;
+  --ls-heading: 0;
+
+  /* ---------- Spacing (4px grid) ---------- */
+  --sp-1:  4px;
+  --sp-2:  8px;
+  --sp-3:  12px;
+  --sp-4:  16px;
+  --sp-5:  20px;
+  --sp-6:  24px;
+  --sp-8:  32px;
+  --sp-10: 40px;
+  --sp-12: 48px;
+  --sp-14: 56px;
+  --sp-16: 64px;
+
+  --sp-section: clamp(48px, 7vw, 96px);    /* 섹션 상하 */
+  --sp-hero:    clamp(56px, 8vw, 112px);   /* 히어로 상단 */
+  --sp-page:    clamp(32px, 5vw, 64px);    /* 내부 페이지 머리 상단 */
+  --sp-head:    clamp(24px, 3.5vw, 40px);  /* 섹션 제목 아래 */
+  --sp-col:     var(--sp-16);              /* 2단 사이 */
+
+  /* ---------- Layout ---------- */
+  --max:  1280px;                     /* 콘텐츠 최대 폭 */
+  --edge: clamp(16px, 4vw, 64px);     /* 좌우 여백 */
+  --head: 65px;                       /* 헤더 높이 (+1px 선) */
+  --grid-gap: var(--sp-4);            /* 카드 격자 간격 */
+
+  /* ---------- Controls ---------- */
+  --ctl-sm: 36px;
+  --ctl-md: 40px;
+  --ctl-lg: 48px;
+  --icon: 18px;
+
+  /* ---------- Radius ---------- */
+  --r-sm:   6px;      /* 포커스 */
+  --r-md:   8px;      /* 카드 · 이미지 · 입력창 · 대화상자 */
+  --r-full: 9999px;   /* 버튼 · 탭 · 태그 */
+
+  /* ---------- Elevation ---------- */
+  --shadow-lg: 0 0 0 1px rgba(26, 28, 32, .08) inset, 0 5px 10px rgba(0, 0, 0, .05), 0 15px 25px rgba(0, 0, 0, .07);
+
+  /* ---------- Motion ---------- */
+  --fast: 150ms;   /* hover, 색 전환 */
+  --std:  250ms;   /* 이미지 확대, 탭 */
+  --ease: cubic-bezier(.4, 0, .2, 1);
+
+  /* ---------- Hero background (메인 상단 격자 효과) ---------- */
+  --fx-cell: 64px;                                              /* 격자 한 칸 */
+  --fx-line: color-mix(in srgb, var(--color-text) 7%, transparent);   /* 격자 선 */
+  --fx-fill: color-mix(in srgb, var(--color-text) 6%, transparent);   /* 작은 사각형 */
+  --fx-dur:  10s;                                               /* 사각형 한 주기 */
+  --fx-fade: 30%, transparent 92%;                              /* 위에서 아래로 사라지는 구간 */
+  --fx-node: 9px;                                               /* 꼭지점 다이아몬드 크기 (홀수 권장: 선 중앙 정렬) */
+  --fx-node-fill: color-mix(in srgb, var(--color-text) 16%, transparent);  /* 다이아몬드 채움색 */
+
+  color-scheme: light;
+}
+
+/* ---------- Dark theme: 같은 토큰 이름에 값만 바꿉니다 ---------- */
+:root[data-theme=dark] {
+  --color-bg:      #141517;
+  --color-bg-2:    #1b1c1f;
+  --color-surface: #1f2124;
+  --color-text:    #f1f2f4;
+  --ink2:          #a9aeb7;
+  --color-divider: #2a2c31;
+  --color-border:  rgba(255, 255, 255, .16);
+  --brand-tint:    #2b1f0d;
+  --shadow-lg: 0 0 0 1px rgba(255, 255, 255, .08) inset, 0 15px 30px rgba(0, 0, 0, .5);
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme=light]) {
+    --color-bg:      #141517;
+    --color-bg-2:    #1b1c1f;
+    --color-surface: #1f2124;
+    --color-text:    #f1f2f4;
+    --ink2:          #a9aeb7;
+    --color-divider: #2a2c31;
+    --color-border:  rgba(255, 255, 255, .16);
+    --brand-tint:    #2b1f0d;
+    --shadow-lg: 0 0 0 1px rgba(255, 255, 255, .08) inset, 0 15px 30px rgba(0, 0, 0, .5);
+    color-scheme: dark;
+  }
+}
